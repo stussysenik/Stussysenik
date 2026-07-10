@@ -1,0 +1,3946 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`golden resolved-tree snapshots > content @ desktop 1`] = `
+{
+  "device": "desktop",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [],
+              "id": "cont-h",
+              "kind": "el",
+              "rect": {
+                "h": 39,
+                "w": 350,
+                "x": 380,
+                "y": 48,
+              },
+            },
+            {
+              "children": [],
+              "id": "cont-p1",
+              "kind": "el",
+              "rect": {
+                "h": 24,
+                "w": 608,
+                "x": 380,
+                "y": 103,
+              },
+            },
+            {
+              "children": [],
+              "id": "cont-p2",
+              "kind": "el",
+              "rect": {
+                "h": 24,
+                "w": 600,
+                "x": 380,
+                "y": 143,
+              },
+            },
+          ],
+          "id": "cont-col",
+          "kind": "column",
+          "rect": {
+            "h": 119,
+            "w": 680,
+            "x": 380,
+            "y": 48,
+          },
+        },
+      ],
+      "id": "cont-root",
+      "kind": "section",
+      "rect": {
+        "h": 215,
+        "w": 1440,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    1440,
+    215,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > content @ mobile 1`] = `
+{
+  "device": "mobile",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [],
+              "id": "cont-h",
+              "kind": "el",
+              "rect": {
+                "h": 32,
+                "w": 284,
+                "x": 24,
+                "y": 48,
+              },
+            },
+            {
+              "children": [],
+              "id": "cont-p1",
+              "kind": "el",
+              "rect": {
+                "h": 48,
+                "w": 342,
+                "x": 24,
+                "y": 96,
+              },
+            },
+            {
+              "children": [],
+              "id": "cont-p2",
+              "kind": "el",
+              "rect": {
+                "h": 48,
+                "w": 342,
+                "x": 24,
+                "y": 160,
+              },
+            },
+          ],
+          "id": "cont-col",
+          "kind": "column",
+          "rect": {
+            "h": 160,
+            "w": 342,
+            "x": 24,
+            "y": 48,
+          },
+        },
+      ],
+      "id": "cont-root",
+      "kind": "section",
+      "rect": {
+        "h": 256,
+        "w": 390,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    390,
+    256,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > content @ tablet 1`] = `
+{
+  "device": "tablet",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [],
+              "id": "cont-h",
+              "kind": "el",
+              "rect": {
+                "h": 36,
+                "w": 328,
+                "x": 24,
+                "y": 48,
+              },
+            },
+            {
+              "children": [],
+              "id": "cont-p1",
+              "kind": "el",
+              "rect": {
+                "h": 24,
+                "w": 608,
+                "x": 24,
+                "y": 100,
+              },
+            },
+            {
+              "children": [],
+              "id": "cont-p2",
+              "kind": "el",
+              "rect": {
+                "h": 24,
+                "w": 600,
+                "x": 24,
+                "y": 140,
+              },
+            },
+          ],
+          "id": "cont-col",
+          "kind": "column",
+          "rect": {
+            "h": 116,
+            "w": 786,
+            "x": 24,
+            "y": 48,
+          },
+        },
+      ],
+      "id": "cont-root",
+      "kind": "section",
+      "rect": {
+        "h": 212,
+        "w": 834,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    834,
+    212,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > cta @ desktop 1`] = `
+{
+  "device": "desktop",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [],
+              "id": "cta-head",
+              "kind": "el",
+              "rect": {
+                "h": 56,
+                "w": 724,
+                "x": 24,
+                "y": 96,
+              },
+            },
+            {
+              "children": [],
+              "id": "cta-btn",
+              "kind": "el",
+              "rect": {
+                "h": 44,
+                "w": 200,
+                "x": 24,
+                "y": 176,
+              },
+            },
+          ],
+          "id": "cta-col",
+          "kind": "column",
+          "rect": {
+            "h": 124,
+            "w": 1392,
+            "x": 24,
+            "y": 96,
+          },
+        },
+      ],
+      "id": "cta-root",
+      "kind": "section",
+      "rect": {
+        "h": 316,
+        "w": 1440,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    1440,
+    316,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > cta @ mobile 1`] = `
+{
+  "device": "mobile",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [],
+              "id": "cta-head",
+              "kind": "el",
+              "rect": {
+                "h": 74,
+                "w": 342,
+                "x": 24,
+                "y": 96,
+              },
+            },
+            {
+              "children": [],
+              "id": "cta-btn",
+              "kind": "el",
+              "rect": {
+                "h": 44,
+                "w": 200,
+                "x": 24,
+                "y": 194,
+              },
+            },
+          ],
+          "id": "cta-col",
+          "kind": "column",
+          "rect": {
+            "h": 142,
+            "w": 342,
+            "x": 24,
+            "y": 96,
+          },
+        },
+      ],
+      "id": "cta-root",
+      "kind": "section",
+      "rect": {
+        "h": 334,
+        "w": 390,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    390,
+    334,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > cta @ tablet 1`] = `
+{
+  "device": "tablet",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [],
+              "id": "cta-head",
+              "kind": "el",
+              "rect": {
+                "h": 46,
+                "w": 604,
+                "x": 24,
+                "y": 96,
+              },
+            },
+            {
+              "children": [],
+              "id": "cta-btn",
+              "kind": "el",
+              "rect": {
+                "h": 44,
+                "w": 200,
+                "x": 24,
+                "y": 166,
+              },
+            },
+          ],
+          "id": "cta-col",
+          "kind": "column",
+          "rect": {
+            "h": 114,
+            "w": 786,
+            "x": 24,
+            "y": 96,
+          },
+        },
+      ],
+      "id": "cta-root",
+      "kind": "section",
+      "rect": {
+        "h": 306,
+        "w": 834,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    834,
+    306,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > custom @ desktop 1`] = `
+{
+  "device": "desktop",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "cust-h",
+                  "kind": "el",
+                  "rect": {
+                    "h": 56,
+                    "w": 699,
+                    "x": 24,
+                    "y": 64,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "cust-p",
+                  "kind": "el",
+                  "rect": {
+                    "h": 24,
+                    "w": 575,
+                    "x": 24,
+                    "y": 132,
+                  },
+                },
+              ],
+              "id": "cust-left",
+              "kind": "column",
+              "rect": {
+                "h": 92,
+                "w": 793,
+                "x": 24,
+                "y": 64,
+              },
+            },
+            {
+              "children": [],
+              "id": "cust-right",
+              "kind": "el",
+              "rect": {
+                "h": 756,
+                "w": 567,
+                "x": 849,
+                "y": 64,
+              },
+            },
+          ],
+          "id": "cust-row",
+          "kind": "row",
+          "rect": {
+            "h": 756,
+            "w": 1392,
+            "x": 24,
+            "y": 64,
+          },
+        },
+      ],
+      "id": "cust-root",
+      "kind": "section",
+      "rect": {
+        "h": 884,
+        "w": 1440,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    1440,
+    884,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > custom @ mobile 1`] = `
+{
+  "device": "mobile",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "cust-h",
+                  "kind": "el",
+                  "rect": {
+                    "h": 111,
+                    "w": 180,
+                    "x": 24,
+                    "y": 64,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "cust-p",
+                  "kind": "el",
+                  "rect": {
+                    "h": 96,
+                    "w": 180,
+                    "x": 24,
+                    "y": 187,
+                  },
+                },
+              ],
+              "id": "cust-left",
+              "kind": "column",
+              "rect": {
+                "h": 219,
+                "w": 180,
+                "x": 24,
+                "y": 64,
+              },
+            },
+            {
+              "children": [],
+              "id": "cust-right",
+              "kind": "el",
+              "rect": {
+                "h": 173,
+                "w": 130,
+                "x": 236,
+                "y": 64,
+              },
+            },
+          ],
+          "id": "cust-row",
+          "kind": "row",
+          "rect": {
+            "h": 219,
+            "w": 342,
+            "x": 24,
+            "y": 64,
+          },
+        },
+      ],
+      "id": "cust-root",
+      "kind": "section",
+      "rect": {
+        "h": 347,
+        "w": 390,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    390,
+    347,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > custom @ tablet 1`] = `
+{
+  "device": "tablet",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "cust-h",
+                  "kind": "el",
+                  "rect": {
+                    "h": 92,
+                    "w": 439,
+                    "x": 24,
+                    "y": 64,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "cust-p",
+                  "kind": "el",
+                  "rect": {
+                    "h": 48,
+                    "w": 439,
+                    "x": 24,
+                    "y": 168,
+                  },
+                },
+              ],
+              "id": "cust-left",
+              "kind": "column",
+              "rect": {
+                "h": 152,
+                "w": 439,
+                "x": 24,
+                "y": 64,
+              },
+            },
+            {
+              "children": [],
+              "id": "cust-right",
+              "kind": "el",
+              "rect": {
+                "h": 420,
+                "w": 315,
+                "x": 495,
+                "y": 64,
+              },
+            },
+          ],
+          "id": "cust-row",
+          "kind": "row",
+          "rect": {
+            "h": 420,
+            "w": 786,
+            "x": 24,
+            "y": 64,
+          },
+        },
+      ],
+      "id": "cust-root",
+      "kind": "section",
+      "rect": {
+        "h": 548,
+        "w": 834,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    834,
+    548,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > faq @ desktop 1`] = `
+{
+  "device": "desktop",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "faq-qt1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 300,
+                    "x": 360,
+                    "y": 64,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "faq-qa1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 24,
+                    "w": 466,
+                    "x": 360,
+                    "y": 100,
+                  },
+                },
+              ],
+              "id": "faq-q1",
+              "kind": "column",
+              "rect": {
+                "h": 60,
+                "w": 720,
+                "x": 360,
+                "y": 64,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "faq-qt2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 288,
+                    "x": 360,
+                    "y": 148,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "faq-qa2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 24,
+                    "w": 475,
+                    "x": 360,
+                    "y": 184,
+                  },
+                },
+              ],
+              "id": "faq-q2",
+              "kind": "column",
+              "rect": {
+                "h": 60,
+                "w": 720,
+                "x": 360,
+                "y": 148,
+              },
+            },
+          ],
+          "id": "faq-col",
+          "kind": "column",
+          "rect": {
+            "h": 144,
+            "w": 720,
+            "x": 360,
+            "y": 64,
+          },
+        },
+      ],
+      "id": "faq-root",
+      "kind": "section",
+      "rect": {
+        "h": 272,
+        "w": 1440,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    1440,
+    272,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > faq @ mobile 1`] = `
+{
+  "device": "mobile",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "faq-qt1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 300,
+                    "x": 24,
+                    "y": 64,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "faq-qa1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 48,
+                    "w": 342,
+                    "x": 24,
+                    "y": 100,
+                  },
+                },
+              ],
+              "id": "faq-q1",
+              "kind": "column",
+              "rect": {
+                "h": 84,
+                "w": 342,
+                "x": 24,
+                "y": 64,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "faq-qt2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 288,
+                    "x": 24,
+                    "y": 172,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "faq-qa2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 48,
+                    "w": 342,
+                    "x": 24,
+                    "y": 208,
+                  },
+                },
+              ],
+              "id": "faq-q2",
+              "kind": "column",
+              "rect": {
+                "h": 84,
+                "w": 342,
+                "x": 24,
+                "y": 172,
+              },
+            },
+          ],
+          "id": "faq-col",
+          "kind": "column",
+          "rect": {
+            "h": 192,
+            "w": 342,
+            "x": 24,
+            "y": 64,
+          },
+        },
+      ],
+      "id": "faq-root",
+      "kind": "section",
+      "rect": {
+        "h": 320,
+        "w": 390,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    390,
+    320,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > faq @ tablet 1`] = `
+{
+  "device": "tablet",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "faq-qt1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 300,
+                    "x": 24,
+                    "y": 64,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "faq-qa1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 24,
+                    "w": 466,
+                    "x": 24,
+                    "y": 100,
+                  },
+                },
+              ],
+              "id": "faq-q1",
+              "kind": "column",
+              "rect": {
+                "h": 60,
+                "w": 786,
+                "x": 24,
+                "y": 64,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "faq-qt2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 288,
+                    "x": 24,
+                    "y": 148,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "faq-qa2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 24,
+                    "w": 475,
+                    "x": 24,
+                    "y": 184,
+                  },
+                },
+              ],
+              "id": "faq-q2",
+              "kind": "column",
+              "rect": {
+                "h": 60,
+                "w": 786,
+                "x": 24,
+                "y": 148,
+              },
+            },
+          ],
+          "id": "faq-col",
+          "kind": "column",
+          "rect": {
+            "h": 144,
+            "w": 786,
+            "x": 24,
+            "y": 64,
+          },
+        },
+      ],
+      "id": "faq-root",
+      "kind": "section",
+      "rect": {
+        "h": 272,
+        "w": 834,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    834,
+    272,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > features @ desktop 1`] = `
+{
+  "device": "desktop",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "feat-i1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 320,
+                    "w": 320,
+                    "x": 24,
+                    "y": 64,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "feat-t1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 213,
+                    "x": 24,
+                    "y": 392,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "feat-b1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 48,
+                    "w": 442,
+                    "x": 24,
+                    "y": 432,
+                  },
+                },
+              ],
+              "id": "feat-c1",
+              "kind": "column",
+              "rect": {
+                "h": 416,
+                "w": 442,
+                "x": 24,
+                "y": 64,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "feat-i2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 320,
+                    "w": 320,
+                    "x": 498,
+                    "y": 64,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "feat-t2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 163,
+                    "x": 498,
+                    "y": 392,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "feat-b2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 24,
+                    "w": 425,
+                    "x": 498,
+                    "y": 432,
+                  },
+                },
+              ],
+              "id": "feat-c2",
+              "kind": "column",
+              "rect": {
+                "h": 392,
+                "w": 442,
+                "x": 498,
+                "y": 64,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "feat-i3",
+                  "kind": "el",
+                  "rect": {
+                    "h": 320,
+                    "w": 320,
+                    "x": 972,
+                    "y": 64,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "feat-t3",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 188,
+                    "x": 972,
+                    "y": 392,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "feat-b3",
+                  "kind": "el",
+                  "rect": {
+                    "h": 48,
+                    "w": 442,
+                    "x": 972,
+                    "y": 432,
+                  },
+                },
+              ],
+              "id": "feat-c3",
+              "kind": "column",
+              "rect": {
+                "h": 416,
+                "w": 442,
+                "x": 972,
+                "y": 64,
+              },
+            },
+          ],
+          "id": "feat-grid",
+          "kind": "grid",
+          "rect": {
+            "h": 416,
+            "w": 1392,
+            "x": 24,
+            "y": 64,
+          },
+        },
+      ],
+      "id": "feat-root",
+      "kind": "section",
+      "rect": {
+        "h": 544,
+        "w": 1440,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    1440,
+    544,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > features @ mobile 1`] = `
+{
+  "device": "mobile",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "feat-i1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 320,
+                    "w": 320,
+                    "x": 24,
+                    "y": 64,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "feat-t1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 213,
+                    "x": 24,
+                    "y": 392,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "feat-b1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 48,
+                    "w": 342,
+                    "x": 24,
+                    "y": 432,
+                  },
+                },
+              ],
+              "id": "feat-c1",
+              "kind": "column",
+              "rect": {
+                "h": 416,
+                "w": 342,
+                "x": 24,
+                "y": 64,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "feat-i2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 320,
+                    "w": 320,
+                    "x": 24,
+                    "y": 512,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "feat-t2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 163,
+                    "x": 24,
+                    "y": 840,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "feat-b2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 48,
+                    "w": 342,
+                    "x": 24,
+                    "y": 880,
+                  },
+                },
+              ],
+              "id": "feat-c2",
+              "kind": "column",
+              "rect": {
+                "h": 416,
+                "w": 342,
+                "x": 24,
+                "y": 512,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "feat-i3",
+                  "kind": "el",
+                  "rect": {
+                    "h": 320,
+                    "w": 320,
+                    "x": 24,
+                    "y": 960,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "feat-t3",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 188,
+                    "x": 24,
+                    "y": 1288,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "feat-b3",
+                  "kind": "el",
+                  "rect": {
+                    "h": 48,
+                    "w": 342,
+                    "x": 24,
+                    "y": 1328,
+                  },
+                },
+              ],
+              "id": "feat-c3",
+              "kind": "column",
+              "rect": {
+                "h": 416,
+                "w": 342,
+                "x": 24,
+                "y": 960,
+              },
+            },
+          ],
+          "id": "feat-grid",
+          "kind": "grid",
+          "rect": {
+            "h": 1312,
+            "w": 342,
+            "x": 24,
+            "y": 64,
+          },
+        },
+      ],
+      "id": "feat-root",
+      "kind": "section",
+      "rect": {
+        "h": 1440,
+        "w": 390,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    390,
+    1440,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > features @ tablet 1`] = `
+{
+  "device": "tablet",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "feat-i1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 240,
+                    "w": 240,
+                    "x": 24,
+                    "y": 64,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "feat-t1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 213,
+                    "x": 24,
+                    "y": 312,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "feat-b1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 48,
+                    "w": 240,
+                    "x": 24,
+                    "y": 352,
+                  },
+                },
+              ],
+              "id": "feat-c1",
+              "kind": "column",
+              "rect": {
+                "h": 336,
+                "w": 240,
+                "x": 24,
+                "y": 64,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "feat-i2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 240,
+                    "w": 240,
+                    "x": 296,
+                    "y": 64,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "feat-t2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 163,
+                    "x": 296,
+                    "y": 312,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "feat-b2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 48,
+                    "w": 240,
+                    "x": 296,
+                    "y": 352,
+                  },
+                },
+              ],
+              "id": "feat-c2",
+              "kind": "column",
+              "rect": {
+                "h": 336,
+                "w": 240,
+                "x": 296,
+                "y": 64,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "feat-i3",
+                  "kind": "el",
+                  "rect": {
+                    "h": 240,
+                    "w": 240,
+                    "x": 568,
+                    "y": 64,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "feat-t3",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 188,
+                    "x": 568,
+                    "y": 312,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "feat-b3",
+                  "kind": "el",
+                  "rect": {
+                    "h": 48,
+                    "w": 240,
+                    "x": 568,
+                    "y": 352,
+                  },
+                },
+              ],
+              "id": "feat-c3",
+              "kind": "column",
+              "rect": {
+                "h": 336,
+                "w": 240,
+                "x": 568,
+                "y": 64,
+              },
+            },
+          ],
+          "id": "feat-grid",
+          "kind": "grid",
+          "rect": {
+            "h": 336,
+            "w": 786,
+            "x": 24,
+            "y": 64,
+          },
+        },
+      ],
+      "id": "feat-root",
+      "kind": "section",
+      "rect": {
+        "h": 464,
+        "w": 834,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    834,
+    464,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > footer @ desktop 1`] = `
+{
+  "device": "desktop",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "foot-h1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 21,
+                    "w": 51,
+                    "x": 24,
+                    "y": 48,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "foot-l1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 21,
+                    "w": 59,
+                    "x": 24,
+                    "y": 77,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "foot-l2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 21,
+                    "w": 51,
+                    "x": 24,
+                    "y": 106,
+                  },
+                },
+              ],
+              "id": "foot-c1",
+              "kind": "column",
+              "rect": {
+                "h": 79,
+                "w": 432,
+                "x": 24,
+                "y": 48,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "foot-h2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 21,
+                    "w": 51,
+                    "x": 504,
+                    "y": 48,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "foot-l3",
+                  "kind": "el",
+                  "rect": {
+                    "h": 21,
+                    "w": 37,
+                    "x": 504,
+                    "y": 77,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "foot-l4",
+                  "kind": "el",
+                  "rect": {
+                    "h": 21,
+                    "w": 51,
+                    "x": 504,
+                    "y": 106,
+                  },
+                },
+              ],
+              "id": "foot-c2",
+              "kind": "column",
+              "rect": {
+                "h": 79,
+                "w": 432,
+                "x": 504,
+                "y": 48,
+              },
+            },
+            {
+              "children": [],
+              "id": "foot-note",
+              "kind": "el",
+              "rect": {
+                "h": 17,
+                "w": 432,
+                "x": 984,
+                "y": 48,
+              },
+            },
+          ],
+          "id": "foot-row",
+          "kind": "row",
+          "rect": {
+            "h": 79,
+            "w": 1392,
+            "x": 24,
+            "y": 48,
+          },
+        },
+      ],
+      "id": "foot-root",
+      "kind": "section",
+      "rect": {
+        "h": 175,
+        "w": 1440,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    1440,
+    175,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > footer @ mobile 1`] = `
+{
+  "device": "mobile",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "foot-h1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 21,
+                    "w": 51,
+                    "x": 24,
+                    "y": 48,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "foot-l1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 21,
+                    "w": 59,
+                    "x": 24,
+                    "y": 77,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "foot-l2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 21,
+                    "w": 51,
+                    "x": 24,
+                    "y": 106,
+                  },
+                },
+              ],
+              "id": "foot-c1",
+              "kind": "column",
+              "rect": {
+                "h": 79,
+                "w": 82,
+                "x": 24,
+                "y": 48,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "foot-h2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 21,
+                    "w": 51,
+                    "x": 154,
+                    "y": 48,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "foot-l3",
+                  "kind": "el",
+                  "rect": {
+                    "h": 21,
+                    "w": 37,
+                    "x": 154,
+                    "y": 77,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "foot-l4",
+                  "kind": "el",
+                  "rect": {
+                    "h": 21,
+                    "w": 51,
+                    "x": 154,
+                    "y": 106,
+                  },
+                },
+              ],
+              "id": "foot-c2",
+              "kind": "column",
+              "rect": {
+                "h": 79,
+                "w": 82,
+                "x": 154,
+                "y": 48,
+              },
+            },
+            {
+              "children": [],
+              "id": "foot-note",
+              "kind": "el",
+              "rect": {
+                "h": 34,
+                "w": 82,
+                "x": 284,
+                "y": 48,
+              },
+            },
+          ],
+          "id": "foot-row",
+          "kind": "row",
+          "rect": {
+            "h": 79,
+            "w": 342,
+            "x": 24,
+            "y": 48,
+          },
+        },
+      ],
+      "id": "foot-root",
+      "kind": "section",
+      "rect": {
+        "h": 175,
+        "w": 390,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    390,
+    175,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > footer @ tablet 1`] = `
+{
+  "device": "tablet",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "foot-h1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 21,
+                    "w": 51,
+                    "x": 24,
+                    "y": 48,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "foot-l1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 21,
+                    "w": 59,
+                    "x": 24,
+                    "y": 77,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "foot-l2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 21,
+                    "w": 51,
+                    "x": 24,
+                    "y": 106,
+                  },
+                },
+              ],
+              "id": "foot-c1",
+              "kind": "column",
+              "rect": {
+                "h": 79,
+                "w": 230,
+                "x": 24,
+                "y": 48,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "foot-h2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 21,
+                    "w": 51,
+                    "x": 302,
+                    "y": 48,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "foot-l3",
+                  "kind": "el",
+                  "rect": {
+                    "h": 21,
+                    "w": 37,
+                    "x": 302,
+                    "y": 77,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "foot-l4",
+                  "kind": "el",
+                  "rect": {
+                    "h": 21,
+                    "w": 51,
+                    "x": 302,
+                    "y": 106,
+                  },
+                },
+              ],
+              "id": "foot-c2",
+              "kind": "column",
+              "rect": {
+                "h": 79,
+                "w": 230,
+                "x": 302,
+                "y": 48,
+              },
+            },
+            {
+              "children": [],
+              "id": "foot-note",
+              "kind": "el",
+              "rect": {
+                "h": 17,
+                "w": 230,
+                "x": 580,
+                "y": 48,
+              },
+            },
+          ],
+          "id": "foot-row",
+          "kind": "row",
+          "rect": {
+            "h": 79,
+            "w": 786,
+            "x": 24,
+            "y": 48,
+          },
+        },
+      ],
+      "id": "foot-root",
+      "kind": "section",
+      "rect": {
+        "h": 175,
+        "w": 834,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    834,
+    175,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > form @ desktop 1`] = `
+{
+  "device": "desktop",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [],
+              "id": "form-h",
+              "kind": "el",
+              "rect": {
+                "h": 39,
+                "w": 333,
+                "x": 480,
+                "y": 48,
+              },
+            },
+            {
+              "children": [],
+              "id": "form-name",
+              "kind": "el",
+              "rect": {
+                "h": 44,
+                "w": 480,
+                "x": 480,
+                "y": 103,
+              },
+            },
+            {
+              "children": [],
+              "id": "form-email",
+              "kind": "el",
+              "rect": {
+                "h": 44,
+                "w": 480,
+                "x": 480,
+                "y": 163,
+              },
+            },
+            {
+              "children": [],
+              "id": "form-role",
+              "kind": "el",
+              "rect": {
+                "h": 44,
+                "w": 480,
+                "x": 480,
+                "y": 223,
+              },
+            },
+            {
+              "children": [],
+              "id": "form-tos",
+              "kind": "el",
+              "rect": {
+                "h": 24,
+                "w": 199,
+                "x": 480,
+                "y": 283,
+              },
+            },
+            {
+              "children": [],
+              "id": "form-submit",
+              "kind": "el",
+              "rect": {
+                "h": 44,
+                "w": 480,
+                "x": 480,
+                "y": 323,
+              },
+            },
+          ],
+          "id": "form-col",
+          "kind": "column",
+          "rect": {
+            "h": 319,
+            "w": 480,
+            "x": 480,
+            "y": 48,
+          },
+        },
+      ],
+      "id": "form-root",
+      "kind": "section",
+      "rect": {
+        "h": 415,
+        "w": 1440,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    1440,
+    415,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > form @ mobile 1`] = `
+{
+  "device": "mobile",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [],
+              "id": "form-h",
+              "kind": "el",
+              "rect": {
+                "h": 32,
+                "w": 271,
+                "x": 24,
+                "y": 48,
+              },
+            },
+            {
+              "children": [],
+              "id": "form-name",
+              "kind": "el",
+              "rect": {
+                "h": 44,
+                "w": 342,
+                "x": 24,
+                "y": 96,
+              },
+            },
+            {
+              "children": [],
+              "id": "form-email",
+              "kind": "el",
+              "rect": {
+                "h": 44,
+                "w": 342,
+                "x": 24,
+                "y": 156,
+              },
+            },
+            {
+              "children": [],
+              "id": "form-role",
+              "kind": "el",
+              "rect": {
+                "h": 44,
+                "w": 342,
+                "x": 24,
+                "y": 216,
+              },
+            },
+            {
+              "children": [],
+              "id": "form-tos",
+              "kind": "el",
+              "rect": {
+                "h": 24,
+                "w": 199,
+                "x": 24,
+                "y": 276,
+              },
+            },
+            {
+              "children": [],
+              "id": "form-submit",
+              "kind": "el",
+              "rect": {
+                "h": 44,
+                "w": 342,
+                "x": 24,
+                "y": 316,
+              },
+            },
+          ],
+          "id": "form-col",
+          "kind": "column",
+          "rect": {
+            "h": 312,
+            "w": 342,
+            "x": 24,
+            "y": 48,
+          },
+        },
+      ],
+      "id": "form-root",
+      "kind": "section",
+      "rect": {
+        "h": 408,
+        "w": 390,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    390,
+    408,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > form @ tablet 1`] = `
+{
+  "device": "tablet",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [],
+              "id": "form-h",
+              "kind": "el",
+              "rect": {
+                "h": 36,
+                "w": 312,
+                "x": 24,
+                "y": 48,
+              },
+            },
+            {
+              "children": [],
+              "id": "form-name",
+              "kind": "el",
+              "rect": {
+                "h": 44,
+                "w": 786,
+                "x": 24,
+                "y": 100,
+              },
+            },
+            {
+              "children": [],
+              "id": "form-email",
+              "kind": "el",
+              "rect": {
+                "h": 44,
+                "w": 786,
+                "x": 24,
+                "y": 160,
+              },
+            },
+            {
+              "children": [],
+              "id": "form-role",
+              "kind": "el",
+              "rect": {
+                "h": 44,
+                "w": 786,
+                "x": 24,
+                "y": 220,
+              },
+            },
+            {
+              "children": [],
+              "id": "form-tos",
+              "kind": "el",
+              "rect": {
+                "h": 24,
+                "w": 199,
+                "x": 24,
+                "y": 280,
+              },
+            },
+            {
+              "children": [],
+              "id": "form-submit",
+              "kind": "el",
+              "rect": {
+                "h": 44,
+                "w": 786,
+                "x": 24,
+                "y": 320,
+              },
+            },
+          ],
+          "id": "form-col",
+          "kind": "column",
+          "rect": {
+            "h": 316,
+            "w": 786,
+            "x": 24,
+            "y": 48,
+          },
+        },
+      ],
+      "id": "form-root",
+      "kind": "section",
+      "rect": {
+        "h": 412,
+        "w": 834,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    834,
+    412,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > gallery @ desktop 1`] = `
+{
+  "device": "desktop",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [],
+              "id": "gal-1",
+              "kind": "el",
+              "rect": {
+                "h": 252,
+                "w": 336,
+                "x": 24,
+                "y": 24,
+              },
+            },
+            {
+              "children": [],
+              "id": "gal-2",
+              "kind": "el",
+              "rect": {
+                "h": 252,
+                "w": 336,
+                "x": 376,
+                "y": 24,
+              },
+            },
+            {
+              "children": [],
+              "id": "gal-3",
+              "kind": "el",
+              "rect": {
+                "h": 252,
+                "w": 336,
+                "x": 728,
+                "y": 24,
+              },
+            },
+            {
+              "children": [],
+              "id": "gal-4",
+              "kind": "el",
+              "rect": {
+                "h": 252,
+                "w": 336,
+                "x": 1080,
+                "y": 24,
+              },
+            },
+          ],
+          "id": "gal-grid",
+          "kind": "grid",
+          "rect": {
+            "h": 252,
+            "w": 1392,
+            "x": 24,
+            "y": 24,
+          },
+        },
+      ],
+      "id": "gal-root",
+      "kind": "section",
+      "rect": {
+        "h": 300,
+        "w": 1440,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    1440,
+    300,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > gallery @ mobile 1`] = `
+{
+  "device": "mobile",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [],
+              "id": "gal-1",
+              "kind": "el",
+              "rect": {
+                "h": 122,
+                "w": 163,
+                "x": 24,
+                "y": 24,
+              },
+            },
+            {
+              "children": [],
+              "id": "gal-2",
+              "kind": "el",
+              "rect": {
+                "h": 122,
+                "w": 163,
+                "x": 203,
+                "y": 24,
+              },
+            },
+            {
+              "children": [],
+              "id": "gal-3",
+              "kind": "el",
+              "rect": {
+                "h": 122,
+                "w": 163,
+                "x": 24,
+                "y": 162,
+              },
+            },
+            {
+              "children": [],
+              "id": "gal-4",
+              "kind": "el",
+              "rect": {
+                "h": 122,
+                "w": 163,
+                "x": 203,
+                "y": 162,
+              },
+            },
+          ],
+          "id": "gal-grid",
+          "kind": "grid",
+          "rect": {
+            "h": 260,
+            "w": 342,
+            "x": 24,
+            "y": 24,
+          },
+        },
+      ],
+      "id": "gal-root",
+      "kind": "section",
+      "rect": {
+        "h": 308,
+        "w": 390,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    390,
+    308,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > gallery @ tablet 1`] = `
+{
+  "device": "tablet",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [],
+              "id": "gal-1",
+              "kind": "el",
+              "rect": {
+                "h": 289,
+                "w": 385,
+                "x": 24,
+                "y": 24,
+              },
+            },
+            {
+              "children": [],
+              "id": "gal-2",
+              "kind": "el",
+              "rect": {
+                "h": 289,
+                "w": 385,
+                "x": 425,
+                "y": 24,
+              },
+            },
+            {
+              "children": [],
+              "id": "gal-3",
+              "kind": "el",
+              "rect": {
+                "h": 289,
+                "w": 385,
+                "x": 24,
+                "y": 329,
+              },
+            },
+            {
+              "children": [],
+              "id": "gal-4",
+              "kind": "el",
+              "rect": {
+                "h": 289,
+                "w": 385,
+                "x": 425,
+                "y": 329,
+              },
+            },
+          ],
+          "id": "gal-grid",
+          "kind": "grid",
+          "rect": {
+            "h": 594,
+            "w": 786,
+            "x": 24,
+            "y": 24,
+          },
+        },
+      ],
+      "id": "gal-root",
+      "kind": "section",
+      "rect": {
+        "h": 642,
+        "w": 834,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    834,
+    642,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > hero @ desktop 1`] = `
+{
+  "device": "desktop",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [],
+              "id": "hero-head",
+              "kind": "el",
+              "rect": {
+                "h": 71,
+                "w": 799,
+                "x": 24,
+                "y": 96,
+              },
+            },
+            {
+              "children": [],
+              "id": "hero-sub",
+              "kind": "el",
+              "rect": {
+                "h": 24,
+                "w": 640,
+                "x": 24,
+                "y": 191,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "hero-go",
+                  "kind": "el",
+                  "rect": {
+                    "h": 44,
+                    "w": 160,
+                    "x": 24,
+                    "y": 239,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "hero-demo",
+                  "kind": "el",
+                  "rect": {
+                    "h": 44,
+                    "w": 160,
+                    "x": 196,
+                    "y": 239,
+                  },
+                },
+              ],
+              "id": "hero-actions",
+              "kind": "row",
+              "rect": {
+                "h": 44,
+                "w": 1392,
+                "x": 24,
+                "y": 239,
+              },
+            },
+          ],
+          "id": "hero-col",
+          "kind": "column",
+          "rect": {
+            "h": 187,
+            "w": 1392,
+            "x": 24,
+            "y": 96,
+          },
+        },
+      ],
+      "id": "hero-root",
+      "kind": "section",
+      "rect": {
+        "h": 379,
+        "w": 1440,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    1440,
+    379,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > hero @ mobile 1`] = `
+{
+  "device": "mobile",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [],
+              "id": "hero-head",
+              "kind": "el",
+              "rect": {
+                "h": 88,
+                "w": 342,
+                "x": 24,
+                "y": 96,
+              },
+            },
+            {
+              "children": [],
+              "id": "hero-sub",
+              "kind": "el",
+              "rect": {
+                "h": 48,
+                "w": 342,
+                "x": 24,
+                "y": 208,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "hero-go",
+                  "kind": "el",
+                  "rect": {
+                    "h": 44,
+                    "w": 160,
+                    "x": 24,
+                    "y": 280,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "hero-demo",
+                  "kind": "el",
+                  "rect": {
+                    "h": 44,
+                    "w": 160,
+                    "x": 196,
+                    "y": 280,
+                  },
+                },
+              ],
+              "id": "hero-actions",
+              "kind": "row",
+              "rect": {
+                "h": 44,
+                "w": 342,
+                "x": 24,
+                "y": 280,
+              },
+            },
+          ],
+          "id": "hero-col",
+          "kind": "column",
+          "rect": {
+            "h": 228,
+            "w": 342,
+            "x": 24,
+            "y": 96,
+          },
+        },
+      ],
+      "id": "hero-root",
+      "kind": "section",
+      "rect": {
+        "h": 420,
+        "w": 390,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    390,
+    420,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > hero @ tablet 1`] = `
+{
+  "device": "tablet",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [],
+              "id": "hero-head",
+              "kind": "el",
+              "rect": {
+                "h": 58,
+                "w": 649,
+                "x": 24,
+                "y": 96,
+              },
+            },
+            {
+              "children": [],
+              "id": "hero-sub",
+              "kind": "el",
+              "rect": {
+                "h": 24,
+                "w": 786,
+                "x": 24,
+                "y": 178,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "hero-go",
+                  "kind": "el",
+                  "rect": {
+                    "h": 44,
+                    "w": 160,
+                    "x": 24,
+                    "y": 226,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "hero-demo",
+                  "kind": "el",
+                  "rect": {
+                    "h": 44,
+                    "w": 160,
+                    "x": 196,
+                    "y": 226,
+                  },
+                },
+              ],
+              "id": "hero-actions",
+              "kind": "row",
+              "rect": {
+                "h": 44,
+                "w": 786,
+                "x": 24,
+                "y": 226,
+              },
+            },
+          ],
+          "id": "hero-col",
+          "kind": "column",
+          "rect": {
+            "h": 174,
+            "w": 786,
+            "x": 24,
+            "y": 96,
+          },
+        },
+      ],
+      "id": "hero-root",
+      "kind": "section",
+      "rect": {
+        "h": 366,
+        "w": 834,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    834,
+    366,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > nav @ desktop 1`] = `
+{
+  "device": "desktop",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [],
+              "id": "nav-logo",
+              "kind": "el",
+              "rect": {
+                "h": 40,
+                "w": 40,
+                "x": 24,
+                "y": 16,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "nav-lk1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 24,
+                    "w": 59,
+                    "x": 580,
+                    "y": 16,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "nav-lk2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 24,
+                    "w": 59,
+                    "x": 663,
+                    "y": 16,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "nav-lk3",
+                  "kind": "el",
+                  "rect": {
+                    "h": 24,
+                    "w": 34,
+                    "x": 746,
+                    "y": 16,
+                  },
+                },
+              ],
+              "id": "nav-links",
+              "kind": "row",
+              "rect": {
+                "h": 24,
+                "w": 1184,
+                "x": 88,
+                "y": 16,
+              },
+            },
+            {
+              "children": [],
+              "id": "nav-cta",
+              "kind": "el",
+              "rect": {
+                "h": 44,
+                "w": 120,
+                "x": 1296,
+                "y": 16,
+              },
+            },
+          ],
+          "id": "nav-bar",
+          "kind": "row",
+          "rect": {
+            "h": 44,
+            "w": 1392,
+            "x": 24,
+            "y": 16,
+          },
+        },
+      ],
+      "id": "nav-root",
+      "kind": "section",
+      "rect": {
+        "h": 76,
+        "w": 1440,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    1440,
+    76,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > nav @ mobile 1`] = `
+{
+  "device": "mobile",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [],
+              "id": "nav-logo",
+              "kind": "el",
+              "rect": {
+                "h": 40,
+                "w": 40,
+                "x": 24,
+                "y": 16,
+              },
+            },
+            {
+              "children": [],
+              "id": "nav-cta",
+              "kind": "el",
+              "rect": {
+                "h": 44,
+                "w": 120,
+                "x": 88,
+                "y": 16,
+              },
+            },
+          ],
+          "id": "nav-bar",
+          "kind": "row",
+          "rect": {
+            "h": 44,
+            "w": 342,
+            "x": 24,
+            "y": 16,
+          },
+        },
+      ],
+      "id": "nav-root",
+      "kind": "section",
+      "rect": {
+        "h": 76,
+        "w": 390,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    390,
+    76,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > nav @ tablet 1`] = `
+{
+  "device": "tablet",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [],
+              "id": "nav-logo",
+              "kind": "el",
+              "rect": {
+                "h": 40,
+                "w": 40,
+                "x": 24,
+                "y": 16,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "nav-lk1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 24,
+                    "w": 59,
+                    "x": 277,
+                    "y": 16,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "nav-lk2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 24,
+                    "w": 59,
+                    "x": 360,
+                    "y": 16,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "nav-lk3",
+                  "kind": "el",
+                  "rect": {
+                    "h": 24,
+                    "w": 34,
+                    "x": 443,
+                    "y": 16,
+                  },
+                },
+              ],
+              "id": "nav-links",
+              "kind": "row",
+              "rect": {
+                "h": 24,
+                "w": 578,
+                "x": 88,
+                "y": 16,
+              },
+            },
+            {
+              "children": [],
+              "id": "nav-cta",
+              "kind": "el",
+              "rect": {
+                "h": 44,
+                "w": 120,
+                "x": 690,
+                "y": 16,
+              },
+            },
+          ],
+          "id": "nav-bar",
+          "kind": "row",
+          "rect": {
+            "h": 44,
+            "w": 786,
+            "x": 24,
+            "y": 16,
+          },
+        },
+      ],
+      "id": "nav-root",
+      "kind": "section",
+      "rect": {
+        "h": 76,
+        "w": 834,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    834,
+    76,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > pricing @ desktop 1`] = `
+{
+  "device": "desktop",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "price-n1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 88,
+                    "x": 56,
+                    "y": 96,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "price-p1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 71,
+                    "w": 67,
+                    "x": 56,
+                    "y": 144,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "price-b1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 44,
+                    "w": 384,
+                    "x": 56,
+                    "y": 231,
+                  },
+                },
+              ],
+              "id": "price-t1",
+              "kind": "column",
+              "rect": {
+                "h": 243,
+                "w": 448,
+                "x": 24,
+                "y": 64,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "price-n2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 38,
+                    "x": 528,
+                    "y": 96,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "price-p2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 71,
+                    "w": 100,
+                    "x": 528,
+                    "y": 144,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "price-b2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 44,
+                    "w": 384,
+                    "x": 528,
+                    "y": 231,
+                  },
+                },
+              ],
+              "id": "price-t2",
+              "kind": "column",
+              "rect": {
+                "h": 243,
+                "w": 448,
+                "x": 496,
+                "y": 64,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "price-n3",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 50,
+                    "x": 1000,
+                    "y": 96,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "price-p3",
+                  "kind": "el",
+                  "rect": {
+                    "h": 71,
+                    "w": 100,
+                    "x": 1000,
+                    "y": 144,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "price-b3",
+                  "kind": "el",
+                  "rect": {
+                    "h": 44,
+                    "w": 384,
+                    "x": 1000,
+                    "y": 231,
+                  },
+                },
+              ],
+              "id": "price-t3",
+              "kind": "column",
+              "rect": {
+                "h": 243,
+                "w": 448,
+                "x": 968,
+                "y": 64,
+              },
+            },
+          ],
+          "id": "price-row",
+          "kind": "grid",
+          "rect": {
+            "h": 243,
+            "w": 1392,
+            "x": 24,
+            "y": 64,
+          },
+        },
+      ],
+      "id": "price-root",
+      "kind": "section",
+      "rect": {
+        "h": 371,
+        "w": 1440,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    1440,
+    371,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > pricing @ mobile 1`] = `
+{
+  "device": "mobile",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "price-n1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 88,
+                    "x": 56,
+                    "y": 96,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "price-p1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 44,
+                    "w": 42,
+                    "x": 56,
+                    "y": 144,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "price-b1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 44,
+                    "w": 278,
+                    "x": 56,
+                    "y": 204,
+                  },
+                },
+              ],
+              "id": "price-t1",
+              "kind": "column",
+              "rect": {
+                "h": 216,
+                "w": 342,
+                "x": 24,
+                "y": 64,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "price-n2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 38,
+                    "x": 56,
+                    "y": 336,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "price-p2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 44,
+                    "w": 63,
+                    "x": 56,
+                    "y": 384,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "price-b2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 44,
+                    "w": 278,
+                    "x": 56,
+                    "y": 444,
+                  },
+                },
+              ],
+              "id": "price-t2",
+              "kind": "column",
+              "rect": {
+                "h": 216,
+                "w": 342,
+                "x": 24,
+                "y": 304,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "price-n3",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 50,
+                    "x": 56,
+                    "y": 576,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "price-p3",
+                  "kind": "el",
+                  "rect": {
+                    "h": 44,
+                    "w": 63,
+                    "x": 56,
+                    "y": 624,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "price-b3",
+                  "kind": "el",
+                  "rect": {
+                    "h": 44,
+                    "w": 278,
+                    "x": 56,
+                    "y": 684,
+                  },
+                },
+              ],
+              "id": "price-t3",
+              "kind": "column",
+              "rect": {
+                "h": 216,
+                "w": 342,
+                "x": 24,
+                "y": 544,
+              },
+            },
+          ],
+          "id": "price-row",
+          "kind": "grid",
+          "rect": {
+            "h": 696,
+            "w": 342,
+            "x": 24,
+            "y": 64,
+          },
+        },
+      ],
+      "id": "price-root",
+      "kind": "section",
+      "rect": {
+        "h": 824,
+        "w": 390,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    390,
+    824,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > pricing @ tablet 1`] = `
+{
+  "device": "tablet",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "price-n1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 88,
+                    "x": 56,
+                    "y": 96,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "price-p1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 58,
+                    "w": 55,
+                    "x": 56,
+                    "y": 144,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "price-b1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 44,
+                    "w": 182,
+                    "x": 56,
+                    "y": 218,
+                  },
+                },
+              ],
+              "id": "price-t1",
+              "kind": "column",
+              "rect": {
+                "h": 230,
+                "w": 246,
+                "x": 24,
+                "y": 64,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "price-n2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 38,
+                    "x": 326,
+                    "y": 96,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "price-p2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 58,
+                    "w": 82,
+                    "x": 326,
+                    "y": 144,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "price-b2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 44,
+                    "w": 182,
+                    "x": 326,
+                    "y": 218,
+                  },
+                },
+              ],
+              "id": "price-t2",
+              "kind": "column",
+              "rect": {
+                "h": 230,
+                "w": 246,
+                "x": 294,
+                "y": 64,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "price-n3",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 50,
+                    "x": 596,
+                    "y": 96,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "price-p3",
+                  "kind": "el",
+                  "rect": {
+                    "h": 58,
+                    "w": 82,
+                    "x": 596,
+                    "y": 144,
+                  },
+                },
+                {
+                  "children": [],
+                  "id": "price-b3",
+                  "kind": "el",
+                  "rect": {
+                    "h": 44,
+                    "w": 182,
+                    "x": 596,
+                    "y": 218,
+                  },
+                },
+              ],
+              "id": "price-t3",
+              "kind": "column",
+              "rect": {
+                "h": 230,
+                "w": 246,
+                "x": 564,
+                "y": 64,
+              },
+            },
+          ],
+          "id": "price-row",
+          "kind": "grid",
+          "rect": {
+            "h": 230,
+            "w": 786,
+            "x": 24,
+            "y": 64,
+          },
+        },
+      ],
+      "id": "price-root",
+      "kind": "section",
+      "rect": {
+        "h": 358,
+        "w": 834,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    834,
+    358,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > testimonials @ desktop 1`] = `
+{
+  "device": "desktop",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "test-q1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 575,
+                    "x": 48,
+                    "y": 88,
+                  },
+                },
+                {
+                  "children": [
+                    {
+                      "children": [],
+                      "id": "test-av1",
+                      "kind": "el",
+                      "rect": {
+                        "h": 40,
+                        "w": 40,
+                        "x": 48,
+                        "y": 136,
+                      },
+                    },
+                    {
+                      "children": [],
+                      "id": "test-nm1",
+                      "kind": "el",
+                      "rect": {
+                        "h": 21,
+                        "w": 139,
+                        "x": 96,
+                        "y": 136,
+                      },
+                    },
+                  ],
+                  "id": "test-a1",
+                  "kind": "row",
+                  "rect": {
+                    "h": 40,
+                    "w": 636,
+                    "x": 48,
+                    "y": 136,
+                  },
+                },
+              ],
+              "id": "test-c1",
+              "kind": "column",
+              "rect": {
+                "h": 136,
+                "w": 684,
+                "x": 24,
+                "y": 64,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "test-q2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 32,
+                    "w": 462,
+                    "x": 756,
+                    "y": 88,
+                  },
+                },
+                {
+                  "children": [
+                    {
+                      "children": [],
+                      "id": "test-av2",
+                      "kind": "el",
+                      "rect": {
+                        "h": 40,
+                        "w": 40,
+                        "x": 756,
+                        "y": 136,
+                      },
+                    },
+                    {
+                      "children": [],
+                      "id": "test-nm2",
+                      "kind": "el",
+                      "rect": {
+                        "h": 21,
+                        "w": 146,
+                        "x": 804,
+                        "y": 136,
+                      },
+                    },
+                  ],
+                  "id": "test-a2",
+                  "kind": "row",
+                  "rect": {
+                    "h": 40,
+                    "w": 636,
+                    "x": 756,
+                    "y": 136,
+                  },
+                },
+              ],
+              "id": "test-c2",
+              "kind": "column",
+              "rect": {
+                "h": 136,
+                "w": 684,
+                "x": 732,
+                "y": 64,
+              },
+            },
+          ],
+          "id": "test-grid",
+          "kind": "grid",
+          "rect": {
+            "h": 136,
+            "w": 1392,
+            "x": 24,
+            "y": 64,
+          },
+        },
+      ],
+      "id": "test-root",
+      "kind": "section",
+      "rect": {
+        "h": 264,
+        "w": 1440,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    1440,
+    264,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > testimonials @ mobile 1`] = `
+{
+  "device": "mobile",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "test-q1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 63,
+                    "w": 294,
+                    "x": 48,
+                    "y": 88,
+                  },
+                },
+                {
+                  "children": [
+                    {
+                      "children": [],
+                      "id": "test-av1",
+                      "kind": "el",
+                      "rect": {
+                        "h": 40,
+                        "w": 40,
+                        "x": 48,
+                        "y": 167,
+                      },
+                    },
+                    {
+                      "children": [],
+                      "id": "test-nm1",
+                      "kind": "el",
+                      "rect": {
+                        "h": 21,
+                        "w": 139,
+                        "x": 96,
+                        "y": 167,
+                      },
+                    },
+                  ],
+                  "id": "test-a1",
+                  "kind": "row",
+                  "rect": {
+                    "h": 40,
+                    "w": 294,
+                    "x": 48,
+                    "y": 167,
+                  },
+                },
+              ],
+              "id": "test-c1",
+              "kind": "column",
+              "rect": {
+                "h": 167,
+                "w": 342,
+                "x": 24,
+                "y": 64,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "test-q2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 63,
+                    "w": 294,
+                    "x": 48,
+                    "y": 279,
+                  },
+                },
+                {
+                  "children": [
+                    {
+                      "children": [],
+                      "id": "test-av2",
+                      "kind": "el",
+                      "rect": {
+                        "h": 40,
+                        "w": 40,
+                        "x": 48,
+                        "y": 358,
+                      },
+                    },
+                    {
+                      "children": [],
+                      "id": "test-nm2",
+                      "kind": "el",
+                      "rect": {
+                        "h": 21,
+                        "w": 146,
+                        "x": 96,
+                        "y": 358,
+                      },
+                    },
+                  ],
+                  "id": "test-a2",
+                  "kind": "row",
+                  "rect": {
+                    "h": 40,
+                    "w": 294,
+                    "x": 48,
+                    "y": 358,
+                  },
+                },
+              ],
+              "id": "test-c2",
+              "kind": "column",
+              "rect": {
+                "h": 167,
+                "w": 342,
+                "x": 24,
+                "y": 255,
+              },
+            },
+          ],
+          "id": "test-grid",
+          "kind": "grid",
+          "rect": {
+            "h": 358,
+            "w": 342,
+            "x": 24,
+            "y": 64,
+          },
+        },
+      ],
+      "id": "test-root",
+      "kind": "section",
+      "rect": {
+        "h": 486,
+        "w": 390,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    390,
+    486,
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`golden resolved-tree snapshots > testimonials @ tablet 1`] = `
+{
+  "device": "tablet",
+  "sections": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "test-q1",
+                  "kind": "el",
+                  "rect": {
+                    "h": 63,
+                    "w": 333,
+                    "x": 48,
+                    "y": 88,
+                  },
+                },
+                {
+                  "children": [
+                    {
+                      "children": [],
+                      "id": "test-av1",
+                      "kind": "el",
+                      "rect": {
+                        "h": 40,
+                        "w": 40,
+                        "x": 48,
+                        "y": 167,
+                      },
+                    },
+                    {
+                      "children": [],
+                      "id": "test-nm1",
+                      "kind": "el",
+                      "rect": {
+                        "h": 21,
+                        "w": 139,
+                        "x": 96,
+                        "y": 167,
+                      },
+                    },
+                  ],
+                  "id": "test-a1",
+                  "kind": "row",
+                  "rect": {
+                    "h": 40,
+                    "w": 333,
+                    "x": 48,
+                    "y": 167,
+                  },
+                },
+              ],
+              "id": "test-c1",
+              "kind": "column",
+              "rect": {
+                "h": 167,
+                "w": 381,
+                "x": 24,
+                "y": 64,
+              },
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "test-q2",
+                  "kind": "el",
+                  "rect": {
+                    "h": 63,
+                    "w": 333,
+                    "x": 453,
+                    "y": 88,
+                  },
+                },
+                {
+                  "children": [
+                    {
+                      "children": [],
+                      "id": "test-av2",
+                      "kind": "el",
+                      "rect": {
+                        "h": 40,
+                        "w": 40,
+                        "x": 453,
+                        "y": 167,
+                      },
+                    },
+                    {
+                      "children": [],
+                      "id": "test-nm2",
+                      "kind": "el",
+                      "rect": {
+                        "h": 21,
+                        "w": 146,
+                        "x": 501,
+                        "y": 167,
+                      },
+                    },
+                  ],
+                  "id": "test-a2",
+                  "kind": "row",
+                  "rect": {
+                    "h": 40,
+                    "w": 333,
+                    "x": 453,
+                    "y": 167,
+                  },
+                },
+              ],
+              "id": "test-c2",
+              "kind": "column",
+              "rect": {
+                "h": 167,
+                "w": 381,
+                "x": 429,
+                "y": 64,
+              },
+            },
+          ],
+          "id": "test-grid",
+          "kind": "grid",
+          "rect": {
+            "h": 167,
+            "w": 786,
+            "x": 24,
+            "y": 64,
+          },
+        },
+      ],
+      "id": "test-root",
+      "kind": "section",
+      "rect": {
+        "h": 295,
+        "w": 834,
+        "x": 0,
+        "y": 0,
+      },
+    },
+  ],
+  "size": [
+    834,
+    295,
+  ],
+  "warnings": [],
+}
+`;

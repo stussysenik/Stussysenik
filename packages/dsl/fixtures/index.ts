@@ -26,13 +26,14 @@ const nav = f({
           alignY: 'centerY',
           spacing: 24,
           children: [
-            { id: 'nav-logo', kind: 'el', content: { kind: 'media', media: 'logo', aspect: '1:1' } },
+            { id: 'nav-logo', kind: 'el', width: { kind: 'px', value: 40 }, content: { kind: 'media', media: 'logo', aspect: '1:1' } },
             {
               id: 'nav-links',
               kind: 'row',
               width: { kind: 'fill' },
               spacing: 24,
               alignX: 'centerX',
+              visible: { base: false, tablet: true },
               children: [
                 { id: 'nav-lk1', kind: 'el', content: { kind: 'text', text: 'Product', level: 'body' } },
                 { id: 'nav-lk2', kind: 'el', content: { kind: 'text', text: 'Pricing', level: 'body' } },

@@ -16,6 +16,7 @@
     "allowImportingTsExtensions": true,
     "paths": {
       "@makeanything/dsl": ["./packages/dsl/src/index.ts"],
+      "@makeanything/dsl/fixtures": ["./packages/dsl/fixtures/index.ts"],
       "@makeanything/solver": ["./packages/solver/src/index.ts"],
       "@makeanything/render-dom": ["./packages/render-dom/src/index.ts"],
       "@makeanything/element": ["./packages/element/src/index.ts"],

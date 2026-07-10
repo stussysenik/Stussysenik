@@ -19,9 +19,9 @@ every group ends with `pnpm check && pnpm test` green before the next begins.
 
 ## 3. M2 — @makeanything/solver
 
-- [ ] 3.1 `solve(doc, device)`: row/column distribution (px→shrink→fill weights), grid row-major flow, padding/spacing/alignment
-- [ ] 3.2 `measure.ts` heuristic (0.52×fontSize, wrap, line count) + media aspect heights; warnings as values (overflow-x, fill-in-unbounded), clamping, never-throw
-- [ ] 3.3 Tests: distribution math cases, overflow warning emission, grid row heights, determinism (two runs deep-equal), golden resolved-tree snapshots for all fixtures × 3 devices
+- [x] 3.1 `solve(doc, device)`: row/column distribution (px→shrink→fill weights), grid row-major flow, padding/spacing/alignment
+- [x] 3.2 `measure.ts` heuristic (0.52×fontSize, wrap, line count) + media aspect heights; warnings as values (overflow-x, fill-in-unbounded), clamping, never-throw
+- [x] 3.3 Tests: distribution math cases, overflow warning emission, grid row heights, determinism (two runs deep-equal), golden resolved-tree snapshots for all fixtures × 3 devices
 
 ## 4. M3 — render-dom + element
 
