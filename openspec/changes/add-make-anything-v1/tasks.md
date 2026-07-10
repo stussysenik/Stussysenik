@@ -5,17 +5,17 @@ every group ends with `pnpm check && pnpm test` green before the next begins.
 
 ## 1. M0 — Workspace scaffold
 
-- [ ] 1.1 Init pnpm workspace: `packages/{dsl,solver,render-dom,element,exemplars}`, `apps/{studio,eval}`, stub entrypoints
-- [ ] 1.2 Wire tooling: strict tsc project refs, oxlint (correctness/suspicious/perf=error), prettier, vitest; root scripts `lint`/`typecheck`/`check`/`test`/`eval`/`dev`
-- [ ] 1.3 Scaffold SvelteKit studio (Svelte 5, Tailwind confined here, shadcn-svelte) serving a blank shell; add `.env.example` (`CEREBRAS_API_KEY`, `MA_MOCK`)
-- [ ] 1.4 Verify acceptance: `pnpm check && pnpm test` exit 0; `pnpm dev` serves
+- [x] 1.1 Init pnpm workspace: `packages/{dsl,solver,render-dom,element,exemplars}`, `apps/{studio,eval}`, stub entrypoints
+- [x] 1.2 Wire tooling: strict tsc project refs, oxlint (correctness/suspicious/perf=error), prettier, vitest; root scripts `lint`/`typecheck`/`check`/`test`/`eval`/`dev`
+- [x] 1.3 Scaffold SvelteKit studio (Svelte 5, Tailwind confined here, shadcn-svelte) serving a blank shell; add `.env.example` (`CEREBRAS_API_KEY`, `MA_MOCK`)
+- [x] 1.4 Verify acceptance: `pnpm check && pnpm test` exit 0; `pnpm dev` serves
 
 ## 2. M1 — @makeanything/dsl
 
-- [ ] 2.1 Zod schemas per SPEC §3: devices, `Responsive<T>` + `resolve`, sizes, spacing scale, padding, alignment, nodes, section roles, content, doc
-- [ ] 2.2 Theme schema (fixed slots, free values), `DEFAULT_TYPE_SCALE`, branded ids, `assertNever`
-- [ ] 2.3 `canonicalize`, `docJsonSchema()`, `parseDoc`; fixture docs (one per section role) in `dsl/fixtures/`
-- [ ] 2.4 Tests: cascade resolution, illegal-doc rejection (bad spacing, nested section, unknown kind, style leakage), canonicalize stability, JSON-schema round-trip for all fixtures
+- [x] 2.1 Zod schemas per SPEC §3: devices, `Responsive<T>` + `resolve`, sizes, spacing scale, padding, alignment, nodes, section roles, content, doc
+- [x] 2.2 Theme schema (fixed slots, free values), `DEFAULT_TYPE_SCALE`, branded ids, `assertNever`
+- [x] 2.3 `canonicalize`, `docJsonSchema()`, `parseDoc`; fixture docs (one per section role) in `dsl/fixtures/`
+- [x] 2.4 Tests: cascade resolution, illegal-doc rejection (bad spacing, nested section, unknown kind, style leakage), canonicalize stability, JSON-schema round-trip for all fixtures
 
 ## 3. M2 — @makeanything/solver
 

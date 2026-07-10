@@ -1,0 +1,21 @@
+{
+  "name": "@makeanything/eval",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "ma-eval": "./src/index.ts"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@makeanything/dsl": "workspace:*",
+    "@makeanything/solver": "workspace:*",
+    "@makeanything/render-dom": "workspace:*",
+    "@makeanything/exemplars": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "make-anything",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.5.1",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "lint": "oxlint",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "check": "pnpm run lint && pnpm run typecheck",
+    "test": "vitest run",
+    "eval": "pnpm --filter @makeanything/eval run start",
+    "dev": "pnpm --filter @makeanything/studio run dev",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "oxlint": "^1.0.0",
+    "prettier": "^3.4.2",
+    "prettier-plugin-svelte": "^3.3.2",
+    "typescript": "^5.7.2",
+    "vitest": "^3.0.0"
+  }
+}

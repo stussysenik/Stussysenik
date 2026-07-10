@@ -1,0 +1,11 @@
+@import 'tailwindcss';
+
+/* Studio chrome is deliberately monochrome — the artifact carries the color. */
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  height: 100%;
+}
