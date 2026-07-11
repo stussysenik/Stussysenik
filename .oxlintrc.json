@@ -18,7 +18,8 @@
     "**/build/**",
     "**/.svelte-kit/**",
     "**/node_modules/**",
-    "**/*.tsbuildinfo"
+    "**/*.tsbuildinfo",
+    "**/demo/make-anything.js"
   ],
   "rules": {
     "import/no-unassigned-import": "off"

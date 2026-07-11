@@ -6,8 +6,16 @@
   "exports": {
     ".": "./src/index.ts"
   },
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --minify --format=iife --outfile=demo/make-anything.js",
+    "test:e2e": "pnpm run build && playwright test"
+  },
   "dependencies": {
     "@makeanything/dsl": "workspace:*",
     "@makeanything/render-dom": "workspace:*"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "esbuild": "^0.24.0"
   }
 }

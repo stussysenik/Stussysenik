@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>make-anything — B&amp;W preview</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, sans-serif;
+        color: #111;
+        background: #fafafa;
+      }
+      header {
+        padding: 24px;
+        border-bottom: 1px solid #e5e5e5;
+      }
+      header h1 {
+        margin: 0;
+        font-size: 20px;
+      }
+      header p {
+        margin: 4px 0 0;
+        color: #666;
+        font-size: 14px;
+      }
+      .devices {
+        display: flex;
+        gap: 32px;
+        align-items: flex-start;
+        padding: 24px;
+        overflow-x: auto;
+      }
+      figure {
+        margin: 0;
+        flex: 0 0 auto;
+      }
+      figcaption {
+        margin-bottom: 8px;
+        font-size: 12px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #666;
+      }
+      make-anything {
+        display: inline-block;
+        vertical-align: top;
+        border: 1px solid #ddd;
+        background: #fff;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>make-anything</h1>
+      <p>One layout document, rendered in B&amp;W at three device widths via the &lt;make-anything&gt; element — no build step.</p>
+    </header>
+
+    <div class="devices">
+      <figure><figcaption>Mobile · 390</figcaption><make-anything id="d-mobile" device="mobile" mode="bw"></make-anything></figure>
+      <figure><figcaption>Tablet · 834</figcaption><make-anything id="d-tablet" device="tablet" mode="bw"></make-anything></figure>
+      <figure><figcaption>Desktop · 1440</figcaption><make-anything id="d-desktop" device="desktop" mode="bw"></make-anything></figure>
+    </div>
+
+    <!-- Classic script (not a module): loads over file:// with no server and no
+         build step for the reviewer. It self-registers the custom element. -->
+    <script src="./make-anything.js"></script>
+    <script>
+      // A three-section landing skeleton in the closed DSL. The same document
+      // drives all three device previews; the element resolves the mobile-first
+      // cascade per device via container queries.
+      const doc = {
+        version: 1,
+        title: 'Landing preview',
+        sections: [
+          {
+            id: 'nav-root',
+            kind: 'section',
+            role: 'nav',
+            padding: { x: 24, y: 16 },
+            children: [
+              {
+                id: 'nav-bar',
+                kind: 'row',
+                width: { kind: 'fill' },
+                alignY: 'centerY',
+                spacing: 24,
+                children: [
+                  { id: 'nav-logo', kind: 'el', width: { kind: 'px', value: 40 }, content: { kind: 'media', media: 'logo', aspect: '1:1' } },
+                  {
+                    id: 'nav-links',
+                    kind: 'row',
+                    width: { kind: 'fill' },
+                    spacing: 24,
+                    alignX: 'centerX',
+                    visible: { base: false, tablet: true },
+                    children: [
+                      { id: 'nav-lk1', kind: 'el', content: { kind: 'text', text: 'Product', level: 'body' } },
+                      { id: 'nav-lk2', kind: 'el', content: { kind: 'text', text: 'Pricing', level: 'body' } },
+                      { id: 'nav-lk3', kind: 'el', content: { kind: 'text', text: 'Docs', level: 'body' } },
+                    ],
+                  },
+                  { id: 'nav-cta', kind: 'el', width: { kind: 'px', value: 120 }, content: { kind: 'control', control: 'button', label: 'Sign up' } },
+                ],
+              },
+            ],
+          },
+          {
+            id: 'hero-root',
+            kind: 'section',
+            role: 'hero',
+            padding: { x: 24, y: 64 },
+            children: [
+              {
+                id: 'hero-col',
+                kind: 'column',
+                width: { kind: 'fill' },
+                spacing: 24,
+                alignX: 'centerX',
+                children: [
+                  { id: 'hero-head', kind: 'el', alignX: 'centerX', content: { kind: 'text', text: 'Layouts that always solve', level: 'display' } },
+                  {
+                    id: 'hero-sub',
+                    kind: 'el',
+                    width: { base: { kind: 'fill' }, desktop: { kind: 'px', value: 560 } },
+                    alignX: 'centerX',
+                    content: { kind: 'text', text: 'Describe a page. Get a real, responsive layout in a closed vocabulary where broken states cannot be expressed.', level: 'body' },
+                  },
+                  {
+                    id: 'hero-actions',
+                    kind: 'row',
+                    spacing: 12,
+                    alignX: 'centerX',
+                    children: [
+                      { id: 'hero-go', kind: 'el', width: { kind: 'px', value: 160 }, content: { kind: 'control', control: 'button', label: 'Start building' } },
+                      { id: 'hero-demo', kind: 'el', width: { kind: 'px', value: 160 }, content: { kind: 'control', control: 'button', label: 'Watch demo' } },
+                    ],
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            id: 'feat-root',
+            kind: 'section',
+            role: 'features',
+            padding: { x: 24, y: 64 },
+            children: [
+              {
+                id: 'feat-grid',
+                kind: 'grid',
+                width: { kind: 'fill' },
+                columns: { base: 1, tablet: 3 },
+                gap: 32,
+                children: [
+                  {
+                    id: 'feat-c1',
+                    kind: 'column',
+                    spacing: 8,
+                    children: [
+                      { id: 'feat-i1', kind: 'el', width: { kind: 'px', value: 40 }, content: { kind: 'media', media: 'icon', aspect: '1:1' } },
+                      { id: 'feat-t1', kind: 'el', content: { kind: 'text', text: 'Closed vocabulary', level: 'h3' } },
+                      { id: 'feat-b1', kind: 'el', content: { kind: 'text', text: 'Every layout is valid by construction — no broken CSS.', level: 'body' } },
+                    ],
+                  },
+                  {
+                    id: 'feat-c2',
+                    kind: 'column',
+                    spacing: 8,
+                    children: [
+                      { id: 'feat-i2', kind: 'el', width: { kind: 'px', value: 40 }, content: { kind: 'media', media: 'icon', aspect: '1:1' } },
+                      { id: 'feat-t2', kind: 'el', content: { kind: 'text', text: 'Streamed live', level: 'h3' } },
+                      { id: 'feat-b2', kind: 'el', content: { kind: 'text', text: 'The page fills in as the model thinks. No spinners.', level: 'body' } },
+                    ],
+                  },
+                  {
+                    id: 'feat-c3',
+                    kind: 'column',
+                    spacing: 8,
+                    children: [
+                      { id: 'feat-i3', kind: 'el', width: { kind: 'px', value: 40 }, content: { kind: 'media', media: 'icon', aspect: '1:1' } },
+                      { id: 'feat-t3', kind: 'el', content: { kind: 'text', text: 'Infinite rewind', level: 'h3' } },
+                      { id: 'feat-b3', kind: 'el', content: { kind: 'text', text: 'Every version is kept. Branch from any point in history.', level: 'body' } },
+                    ],
+                  },
+                ],
+              },
+            ],
+          },
+        ],
+      };
+
+      for (const id of ['d-mobile', 'd-tablet', 'd-desktop']) {
+        document.getElementById(id).doc = doc;
+      }
+      document.addEventListener('ma-node-click', (event) => {
+        console.log('ma-node-click', event.detail.nodeId);
+      });
+    </script>
+  </body>
+</html>
