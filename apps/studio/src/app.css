@@ -1,8 +1,11 @@
 @import 'tailwindcss';
 
-/* Studio chrome is deliberately monochrome — the artifact carries the color. */
+/* Studio chrome is deliberately monochrome — the artifact carries the color.
+   The lone accent is the selection outline; it inherits through the canvas
+   element's open shadow root (custom properties pierce shadow boundaries). */
 :root {
   color-scheme: light;
+  --ma-accent: #2563eb;
 }
 
 html,

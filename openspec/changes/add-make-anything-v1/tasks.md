@@ -32,12 +32,12 @@ every group ends with `pnpm check && pnpm test` green before the next begins.
 
 ## 5. M4 — Studio core (datagraph + generation + shell)
 
-- [ ] 5.1 SQLite (better-sqlite3, WAL): projects/docs/nodes/events per SPEC §8; append-only guards; parseDoc gate on every write
-- [ ] 5.2 Generation route: AI SDK `streamObject` with `docJsonSchema()`; Cerebras provider (verify live Gemma 4 31B model id) + deterministic mock provider (`MA_MOCK=1`) through the same path
-- [ ] 5.3 Prompt assembly from versioned `prompts/*.md` (doctrine, vocabulary crib, exemplar slots, edit context with preserve-ids); bounded repair loop (2 attempts, honest failure, failures logged)
-- [ ] 5.4 Studio UI: prompt box (⌘↵) → streaming skeleton on `<make-anything>` canvas; device switcher; selection outline + breadcrumb; B&W/FULL-DESIGN toggle (FULL-DESIGN disabled)
-- [ ] 5.5 History rail: DAG timeline with forks, rewind on click, branch on generate-from-history; section-id diff marks untouched sections
-- [ ] 5.6 Playwright walkthrough: generate (mock) → edit → rewind → branch → both branches visible; restart → history intact; DB rows validate; HEAD correct at each step
+- [x] 5.1 SQLite (better-sqlite3, WAL): projects/docs/nodes/events per SPEC §8; append-only guards; parseDoc gate on every write
+- [x] 5.2 Generation route: AI SDK `streamObject` with `docJsonSchema()`; Cerebras provider (verify live Gemma 4 31B model id) + deterministic mock provider (`MA_MOCK=1`) through the same path
+- [x] 5.3 Prompt assembly from versioned `prompts/*.md` (doctrine, vocabulary crib, exemplar slots, edit context with preserve-ids); bounded repair loop (2 attempts, honest failure, failures logged)
+- [x] 5.4 Studio UI: prompt box (⌘↵) → streaming skeleton on `<make-anything>` canvas; device switcher; selection outline + breadcrumb; B&W/FULL-DESIGN toggle (FULL-DESIGN disabled)
+- [x] 5.5 History rail: DAG timeline with forks, rewind on click, branch on generate-from-history; section-id diff marks untouched sections
+- [x] 5.6 Playwright walkthrough: generate (mock) → edit → rewind → branch → both branches visible; restart → history intact; DB rows validate; HEAD correct at each step
 
 ## 6. M5 — Exemplars + prompts + eval
 

@@ -8,19 +8,27 @@
     "build": "vite build",
     "preview": "vite preview",
     "sync": "svelte-kit sync",
-    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json"
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
+    "@ai-sdk/cerebras": "^3.0.7",
     "@makeanything/dsl": "workspace:*",
     "@makeanything/element": "workspace:*",
     "@makeanything/exemplars": "workspace:*",
-    "@makeanything/render-dom": "workspace:*"
+    "@makeanything/render-dom": "workspace:*",
+    "ai": "^7.0.19",
+    "better-sqlite3": "^12.11.1",
+    "ulid": "^3.0.2"
   },
   "devDependencies": {
+    "@ai-sdk/provider": "4.0.3",
+    "@playwright/test": "^1.61.1",
     "@sveltejs/adapter-node": "^5.2.9",
     "@sveltejs/kit": "^2.9.0",
     "@sveltejs/vite-plugin-svelte": "^5.0.1",
     "@tailwindcss/vite": "^4.0.0",
+    "@types/better-sqlite3": "^7.6.13",
     "svelte": "^5.15.0",
     "svelte-check": "^4.1.1",
     "tailwindcss": "^4.0.0",

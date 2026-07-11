@@ -10,7 +10,7 @@
   "scripts": {
     "lint": "oxlint",
     "typecheck": "tsc --noEmit -p tsconfig.json",
-    "check": "pnpm run lint && pnpm run typecheck",
+    "check": "pnpm run lint && pnpm run typecheck && pnpm --filter @makeanything/studio run check",
     "test": "vitest run",
     "eval": "pnpm --filter @makeanything/eval run start",
     "dev": "pnpm --filter @makeanything/studio run dev",
