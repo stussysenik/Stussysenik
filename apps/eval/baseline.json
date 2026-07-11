@@ -1,0 +1,101 @@
+{
+  "provider": "mock",
+  "overall": {
+    "parse": 1,
+    "solve": 1,
+    "lint": 1
+  },
+  "byGroup": [
+    {
+      "group": "content",
+      "n": 3,
+      "parse": 1,
+      "solve": 1,
+      "lint": 1
+    },
+    {
+      "group": "cta",
+      "n": 3,
+      "parse": 1,
+      "solve": 1,
+      "lint": 1
+    },
+    {
+      "group": "custom",
+      "n": 3,
+      "parse": 1,
+      "solve": 1,
+      "lint": 1
+    },
+    {
+      "group": "faq",
+      "n": 3,
+      "parse": 1,
+      "solve": 1,
+      "lint": 1
+    },
+    {
+      "group": "features",
+      "n": 3,
+      "parse": 1,
+      "solve": 1,
+      "lint": 1
+    },
+    {
+      "group": "footer",
+      "n": 3,
+      "parse": 1,
+      "solve": 1,
+      "lint": 1
+    },
+    {
+      "group": "form",
+      "n": 3,
+      "parse": 1,
+      "solve": 1,
+      "lint": 1
+    },
+    {
+      "group": "gallery",
+      "n": 3,
+      "parse": 1,
+      "solve": 1,
+      "lint": 1
+    },
+    {
+      "group": "hero",
+      "n": 3,
+      "parse": 1,
+      "solve": 1,
+      "lint": 1
+    },
+    {
+      "group": "nav",
+      "n": 3,
+      "parse": 1,
+      "solve": 1,
+      "lint": 1
+    },
+    {
+      "group": "page",
+      "n": 12,
+      "parse": 1,
+      "solve": 1,
+      "lint": 1
+    },
+    {
+      "group": "pricing",
+      "n": 3,
+      "parse": 1,
+      "solve": 1,
+      "lint": 1
+    },
+    {
+      "group": "testimonials",
+      "n": 3,
+      "parse": 1,
+      "solve": 1,
+      "lint": 1
+    }
+  ]
+}

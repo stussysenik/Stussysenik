@@ -1,0 +1,14 @@
+[
+  { "id": "gnarly-hero-split", "group": "hero", "difficulty": "gnarly", "prompt": "an editorial hero with an asymmetric 7/5 split, a display headline crossing the column, and a tall portrait that hides on mobile" },
+  { "id": "gnarly-pricing-highlight", "group": "pricing", "difficulty": "gnarly", "prompt": "a three-tier pricing table where the middle plan is emphasized, each tier with a long feature list and a distinct button label" },
+  { "id": "gnarly-features-dense", "group": "features", "difficulty": "gnarly", "prompt": "a six-item feature grid that collapses from three columns to one on mobile, each item with an icon, a heading, and two sentences" },
+  { "id": "gnarly-footer-mega", "group": "footer", "difficulty": "gnarly", "prompt": "a mega footer: four link columns over a base row with a copyright on the left and a made-with note on the right" },
+  { "id": "gnarly-testimonial-pull", "group": "testimonials", "difficulty": "gnarly", "prompt": "a single oversized centered pull-quote with an avatar and a two-line attribution beneath it" },
+  { "id": "gnarly-form-inline", "group": "form", "difficulty": "gnarly", "prompt": "a brutalist inline email capture: a shouted heading, a wide input, and a blunt button on the same row" },
+  { "id": "gnarly-gallery-dense", "group": "gallery", "difficulty": "gnarly", "prompt": "a dense brutalist tile wall of square images, four across on desktop and two on mobile, edge to edge with no gaps" },
+  { "id": "gnarly-nav-responsive", "group": "nav", "difficulty": "gnarly", "prompt": "a navigation bar that centers its links on desktop but collapses to just a wordmark and a menu label on mobile" },
+  { "id": "gnarly-faq-two-col", "group": "faq", "difficulty": "gnarly", "prompt": "a two-column editorial FAQ with wide gutters, four question-and-answer blocks that stack on mobile" },
+  { "id": "gnarly-content-measure", "group": "content", "difficulty": "gnarly", "prompt": "a long-form essay held to a comfortable reading measure on desktop but full width on mobile, with a subhead midway" },
+  { "id": "gnarly-cta-fullbleed", "group": "cta", "difficulty": "gnarly", "prompt": "a brutalist full-bleed CTA with one oversized line and a single full-width button beneath it" },
+  { "id": "gnarly-custom-manifesto", "group": "custom", "difficulty": "gnarly", "prompt": "a manifesto band with a caption label, one giant statement, and a wall of short tags in a tight grid" }
+]

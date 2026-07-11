@@ -8,5 +8,8 @@
   },
   "dependencies": {
     "@makeanything/dsl": "workspace:*"
+  },
+  "devDependencies": {
+    "@makeanything/solver": "workspace:*"
   }
 }

@@ -7,6 +7,7 @@ import type { EventInput, IntentKind } from '$lib/server/datagraph';
 import { defaultDb } from '$lib/server/db';
 import { diffDocs } from '$lib/server/diff';
 import { runGeneration } from '$lib/server/generate';
+import { retrieveExemplars } from '$lib/server/hints';
 import type { Doc } from '@makeanything/dsl';
 import type { RequestHandler } from './$types';
 
@@ -32,7 +33,8 @@ export const POST: RequestHandler = async ({ request }) => {
         let finalDoc: Doc | null = null;
         let attempts = 0;
         let failure: string | null = null;
-        for await (const ev of runGeneration({ intent: body.intent, currentDoc })) {
+        const exemplars = retrieveExemplars(body.intent);
+        for await (const ev of runGeneration({ intent: body.intent, currentDoc, exemplars })) {
           if (ev.type === 'partial') send({ type: 'partial', doc: ev.doc });
           else if (ev.type === 'final') {
             finalDoc = ev.doc;

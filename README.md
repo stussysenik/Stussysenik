@@ -1,3 +1,5 @@
+Note: Update, I think it'd be worthwhile to also spend some time like essentially what would be the right analysis of like images and such to feed the context of the AI/LLM... I guess what I'm saying like we could teach an AI probably how to improve the quality and such I'd say.
+
 # make-anything
 
 **Generate real, responsive website layouts — not wireframes, not mockups — from a description or a screenshot, in a layout language where invalid layouts are unrepresentable.**

@@ -29,6 +29,9 @@ importers:
 
   apps/eval:
     dependencies:
+      '@ai-sdk/cerebras':
+        specifier: ^3.0.7
+        version: 3.0.7(zod@4.4.3)
       '@makeanything/dsl':
         specifier: workspace:*
         version: link:../../packages/dsl
@@ -41,6 +44,9 @@ importers:
       '@makeanything/solver':
         specifier: workspace:*
         version: link:../../packages/solver
+      ai:
+        specifier: ^7.0.19
+        version: 7.0.19(zod@4.4.3)
     devDependencies:
       tsx:
         specifier: ^4.19.2
@@ -141,6 +147,10 @@ importers:
       '@makeanything/dsl':
         specifier: workspace:*
         version: link:../dsl
+    devDependencies:
+      '@makeanything/solver':
+        specifier: workspace:*
+        version: link:../solver
 
   packages/render-dom:
     dependencies:

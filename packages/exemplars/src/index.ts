@@ -1,4 +1,10 @@
-// @makeanything/exemplars — curated DSL fragments + tag retrieval. Zero runtime
-// deps. Populated in M5 (SPEC.md §7).
+// @makeanything/exemplars — the taste corpus + tag retrieval. Zero runtime deps
+// beyond the DSL (SPEC §7). Fragments are validated at module load in `corpus.ts`.
+export { CORPUS } from './corpus.ts';
+export { retrieve } from './retrieve.ts';
+export { AESTHETICS } from './types.ts';
+export type { Aesthetic, Exemplar } from './types.ts';
 
-export const EXEMPLAR_COUNT = 0;
+import { CORPUS } from './corpus.ts';
+
+export const EXEMPLAR_COUNT = CORPUS.length;

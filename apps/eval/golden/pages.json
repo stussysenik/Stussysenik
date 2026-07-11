@@ -1,0 +1,14 @@
+[
+  { "id": "page-landing", "group": "page", "difficulty": "standard", "prompt": "a SaaS landing page: nav, hero, features, pricing, and a closing CTA" },
+  { "id": "page-startup", "group": "page", "difficulty": "standard", "prompt": "a startup homepage with a hero, three testimonials, a pricing table, and a footer" },
+  { "id": "page-product", "group": "page", "difficulty": "standard", "prompt": "a product page with a hero, a feature grid, an FAQ, and a sign-up form" },
+  { "id": "page-portfolio", "group": "page", "difficulty": "standard", "prompt": "an editorial portfolio: masthead nav, an asymmetric hero, a project gallery, and a colophon footer" },
+  { "id": "page-agency", "group": "page", "difficulty": "standard", "prompt": "an agency site with a bold hero, a stats band, selected work, and a contact form" },
+  { "id": "page-newsletter", "group": "page", "difficulty": "standard", "prompt": "a newsletter landing page with an editorial hero, a pull-quote, pricing, and a subscribe form" },
+  { "id": "page-docs", "group": "page", "difficulty": "standard", "prompt": "a documentation page with a nav, an article column, an FAQ, and a footer" },
+  { "id": "page-brutal", "group": "page", "difficulty": "standard", "prompt": "a brutalist launch page: a loud hero, a three-cell feature band, a price slab, and a full-width CTA" },
+  { "id": "page-full", "group": "page", "difficulty": "gnarly", "prompt": "a complete marketing site: nav, hero, features, gallery, testimonials, pricing, faq, and footer" },
+  { "id": "page-minimal", "group": "page", "difficulty": "terse", "prompt": "a simple landing page" },
+  { "id": "page-magazine", "group": "page", "difficulty": "standard", "prompt": "an elegant magazine home with a serif masthead, a hero, an article, and a stats band" },
+  { "id": "page-saas-clean", "group": "page", "difficulty": "standard", "prompt": "a clean, minimal SaaS marketing page with hero, features, and pricing" }
+]

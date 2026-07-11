@@ -10,10 +10,12 @@
     "start": "tsx src/index.ts"
   },
   "dependencies": {
+    "@ai-sdk/cerebras": "^3.0.7",
     "@makeanything/dsl": "workspace:*",
     "@makeanything/solver": "workspace:*",
     "@makeanything/render-dom": "workspace:*",
-    "@makeanything/exemplars": "workspace:*"
+    "@makeanything/exemplars": "workspace:*",
+    "ai": "^7.0.19"
   },
   "devDependencies": {
     "tsx": "^4.19.2"
