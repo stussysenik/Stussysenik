@@ -1,0 +1,18 @@
+{
+  "wave": 1,
+  "change": null,
+  "task": null,
+  "gates": {},
+  "blocked": false,
+  "next": [
+    "0 TEACHER — write the first spec: what is this project and what does it build"
+  ],
+  "parked": [],
+  "archived": [],
+  "carry": [
+    "openspec binary is at @fission-ai/openspec. Use `openspec validate <id> --strict`.",
+    "CLAUDE.md is the law; GEMINI.md is the Artisan-MTS agent mandate — separate, never symlinked.",
+    "status.sh reads from state.json. verify.sh delegates to per-subsystem gates."
+  ],
+  "updated": null
+}

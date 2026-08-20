@@ -1,0 +1,30 @@
+schema: spec-driven
+
+context: |
+  PROJECT_NAME — PROJECT_DESCRIPTION.
+
+  SOURCE OF TRUTH: Read CLAUDE.md before authoring any artifact.
+  GEMINI.md is the Artisan-MTS agent mandate (separate, never symlinked).
+  DOCS/FACTORY.md is the operating manual.
+
+  Tech stack:
+  - Language: PROJECT_LANGUAGE
+  - Build: PROJECT_BUILD_COMMAND
+
+  Product doctrine:
+  [Describe the project's unfair advantage, key design decisions, non-goals.]
+
+  Managed by: @fission-ai/openspec
+
+rules:
+  proposal:
+    - Keep proposals under 500 words
+    - Always include a "Non-goals" section
+    - Include Footprint estimate (file/LOC current → target)
+    - Cite READINGS for non-obvious claims
+  tasks:
+    - Break tasks into chunks of max 2 hours
+    - Each task must be independently verifiable
+    - Phases must declare dependencies explicitly
+  design:
+    - Present at least two implementation paths when trade-offs exist

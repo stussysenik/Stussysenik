@@ -1,0 +1,6 @@
+# PROJECT_NAME — Session Log
+#
+# Format: ISO8601 ROLE summary, one line, appended never inserted.
+# File order is authoritative; timestamps may not be monotonic.
+
+<!-- Add entries below this line -->
